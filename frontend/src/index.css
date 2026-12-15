@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gray-50 text-gray-800;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #eef6ff;
+}
+::-webkit-scrollbar-thumb {
+  background: #59a4ff;
+  border-radius: 8px;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-primary-600 px-5 py-2.5 font-medium text-white shadow-soft transition-all hover:bg-primary-700 hover:shadow-card active:scale-95 disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-primary-600 px-5 py-2.5 font-medium text-primary-700 transition-all hover:bg-primary-50 active:scale-95;
+  }
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-red-500 px-4 py-2 text-sm font-medium text-white shadow-soft transition-all hover:bg-red-600 active:scale-95;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-gray-600 transition-all hover:bg-gray-100 active:scale-95;
+  }
+  .card {
+    @apply rounded-2xl border border-gray-100 bg-white p-5 shadow-soft transition-shadow hover:shadow-card;
+  }
+  .input {
+    @apply w-full rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-sm outline-none transition-all focus:border-primary-500 focus:ring-2 focus:ring-primary-100;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-gray-700;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+  .table-wrap {
+    @apply overflow-x-auto rounded-2xl border border-gray-100 bg-white shadow-soft;
+  }
+  .table-base {
+    @apply w-full min-w-[600px] text-left text-sm;
+  }
+  .table-base thead {
+    @apply bg-primary-900 text-white;
+  }
+  .table-base th {
+    @apply px-4 py-3 font-medium;
+  }
+  .table-base td {
+    @apply px-4 py-3 border-t border-gray-100;
+  }
+  .table-base tbody tr:hover {
+    @apply bg-primary-50/50;
+  }
+  .sidebar-link {
+    @apply flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm font-medium text-gray-600 transition-all hover:bg-primary-50 hover:text-primary-700;
+  }
+  .sidebar-link-active {
+    @apply bg-primary-600 text-white shadow-soft hover:bg-primary-600 hover:text-white;
+  }
+}
