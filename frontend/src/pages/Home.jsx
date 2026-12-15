@@ -123,12 +123,16 @@ export default function Home() {
             </ol>
           </div>
           <div className="card !p-3">
-            <h3 className="mb-3 px-2 font-display text-lg font-semibold text-primary-900">Video Alfa</h3>
-            <video controls className="w-full rounded-xl">
-              <source src="/video/video-alfa.mp4.mp4" type="video/mp4" />
-              Tu navegador no soporta el video.
-            </video>
-          </div>
+  <h3 className="mb-3 px-2 font-display text-lg font-semibold text-primary-900">
+    Video Alfa
+  </h3>
+  <video controls className="w-full h-64 object-cover rounded-xl">
+    <source src="/video/video-alfa.mp4.mp4" type="video/mp4" />
+    Tu navegador no soporta el video.
+  </video>
+</div>
+
+
         </div>
       </section>
 
