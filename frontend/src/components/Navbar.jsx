@@ -25,7 +25,7 @@ export default function Navbar({ onOpenCart }) {
     <header className="sticky top-0 z-40 border-b border-gray-100 bg-white/90 backdrop-blur-md">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-8">
         <Link to="/" className="flex items-center gap-2">
-          <img src="/img/ALFA-remo.png" alt="Alfa" className="h-10 w-auto" onError={(e) => { e.target.src = 'https://placehold.co/120x40?text=ALFA' }} />
+          <img src="/img/ALFA-remo.png" alt="Alfa" className="h-14 w-auto" onError={(e) => { e.target.src = 'https://placehold.co/120x40?text=ALFA' }} />
         </Link>
 
         <ul className="hidden items-center gap-7 md:flex">
